@@ -1,0 +1,10 @@
+{
+  "name": "Time to Jornada Intensiva",
+  "description": "Contador del tiempo que falta para que empiece la jornada intensiva",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "vico256.png"
+  }
+}
